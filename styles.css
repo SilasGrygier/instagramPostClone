@@ -1,0 +1,28 @@
+:root {
+  --color-primary-bg: #ffffff;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100dvh; /*sets website view port height to take up full viewport*/
+  display: flex; /*Sets up a flex container so that child can take up the full width*/
+  flex-direction: column;
+}
+
+body {
+  flex: 1; /* Takes up entire vertical space of parent (html) */
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-primary-bg);
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  height: 70px;
+  margin: 20px 20px;
+}
